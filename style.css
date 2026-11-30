@@ -65,3 +65,102 @@ h1{font-size:clamp(3.4rem,6.5vw,6.2rem);line-height:1.04;letter-spacing:-.075em;
 }
 @media(max-width:390px){.container{width:calc(100% - 30px)}.skills-grid{grid-template-columns:1fr}.skill-card{min-height:0}.skill-icon{margin-bottom:17px}.hero-actions .button{padding:12px 14px;font-size:.75rem}.terminal-body{font-size:.61rem}.contact-section h2{font-size:2.35rem}.footer .brand{font-size:1.05rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* =================================
+   COMPACT REFERENCE-INSPIRED DESIGN
+================================= */
+
+@media (min-width: 701px) {
+
+    .container {
+        width: min(870px, calc(100% - 48px));
+    }
+
+    .nav {
+        height: 62px;
+    }
+
+    .nav-links {
+        gap: 27px;
+        font-size: 0.72rem;
+    }
+
+    .brand {
+        font-size: 1.05rem;
+    }
+
+    .hero {
+        min-height: 555px;
+        padding-top: 65px;
+        padding-bottom: 85px;
+        gap: 35px;
+    }
+
+    h1 {
+        font-size: clamp(2.8rem, 4.6vw, 3.7rem);
+        line-height: 1.08;
+        margin: 22px 0 19px;
+    }
+
+    .hero-lead {
+        font-size: 0.88rem;
+        line-height: 1.8;
+    }
+
+    .hero-actions {
+        margin-top: 25px;
+    }
+
+    .button {
+        padding: 11px 15px;
+        font-size: 0.75rem;
+    }
+
+    .hero-meta {
+        margin-top: 32px;
+        font-size: 0.59rem;
+    }
+
+    .terminal-body {
+        min-height: 245px;
+        padding: 20px;
+        font-size: 0.66rem;
+        line-height: 2;
+    }
+
+    .terminal-top {
+        height: 37px;
+    }
+
+    .terminal-bottom {
+        height: 33px;
+    }
+
+    .section {
+        padding-top: 85px;
+        padding-bottom: 85px;
+    }
+
+    .section-heading h2,
+    .learning-grid h2 {
+        font-size: 2.7rem;
+    }
+
+    .skills-grid {
+        gap: 11px;
+    }
+
+    .skill-card {
+        padding: 19px 15px;
+        min-height: 215px;
+    }
+
+    .project-art {
+        height: 170px;
+    }
+
+    .contact-section {
+        padding-top: 95px;
+        padding-bottom: 90px;
+    }
+}
