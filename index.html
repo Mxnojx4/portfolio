@@ -94,18 +94,18 @@
   <h2>Projects</h2>
   <div class="projects">
     <article class="project">
-      <div class="p-art" aria-hidden="true"><span>Project / 001</span><div class="win"><b></b><b></b><b></b><div class="win-body"><span>12:04:11 login failed</span><span>12:04:12 login failed</span><span>12:04:15 alert raised</span></div></div><span>Log monitoring</span></div>
+      <div class="p-art" aria-hidden="true"><span>Project / 001</span><div class="win"><b></b><b></b><b></b><div class="win-body"><span>scope-check → IN SCOPE</span><span>http · tls · web · api</span><span>findings: high 1 · medium 3</span></div></div><span>Web and API recon</span></div>
       <div class="p-body">
-        <div class="p-head"><span class="kind">Security monitoring</span><span class="badge">GitHub project</span></div>
-        <h3>Sentinel-SIEM</h3>
-        <p class="desc">A security project exploring log monitoring and threat visibility.</p>
+        <div class="p-head"><span class="kind">Security tooling</span><span class="badge">GitHub project</span></div>
+        <h3>ReconX</h3>
+        <p class="desc">A scope-enforced Python CLI that automates authorised web and API reconnaissance and reports findings mapped to the OWASP Top 10 and API Top 10.</p>
         <div class="p-grid">
-          <div><h4>Objective</h4><p>Collect and review security logs in one place so suspicious activity is easier to spot.</p></div>
-          <div><h4>Approach</h4><p>Python scripts that read logs and flag events worth investigating.</p></div>
-          <div><h4>Result</h4><p class="todo">Add: which detections you built and how you tested them.</p></div>
-          <div><h4>What I learned</h4><p class="todo">Add: one thing this taught you about detection.</p></div>
+          <div><h4>Objective</h4><p>Make reconnaissance easier to run, review and document, with a guard that refuses out-of-scope targets.</p></div>
+          <div><h4>Approach</h4><p>A modular pipeline: DNS, ports, HTTP, TLS, cookie and CORS checks, content discovery and OpenAPI endpoint inventory.</p></div>
+          <div><h4>Result</h4><p>One command produces severity-rated JSON, Markdown and HTML reports. Includes unit tests and CI on GitHub.</p></div>
+          <div><h4>What I learned</h4><p>Building scope enforcement in from the start, and treating tool output as leads to verify manually in Burp Suite, not as proof.</p></div>
         </div>
-        <div class="p-foot"><ul class="tags"><li>Python</li><li>Security</li><li>Logging</li></ul><a class="link" href="https://github.com/Mxnojx4/Sentinel-SIEM" target="_blank" rel="noreferrer">View repository ↗</a></div>
+        <div class="p-foot"><ul class="tags"><li>Python</li><li>Linux</li><li>Recon</li><li>OWASP</li></ul><a class="link" href="https://github.com/Mxnojx4/ReconX" target="_blank" rel="noreferrer">View repository ↗</a></div>
       </div>
     </article>
     <article class="project">
